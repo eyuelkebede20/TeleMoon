@@ -104,7 +104,7 @@ export function teleMoon({ url, key }: { url: string; key: string }) {
 
     /** What this key did, how much it stores, and the state of every upload. */
     usage: (options: { days?: number; before?: number; limit?: number } = {}) =>
-      call<Usage>('GET', `/usage?${new URLSearchParams(Object.entries(options).map(([k, v]) => [k, String(v)]))}`),
+      call<Usage>('GET', `/usage?${new URLSearchParams(Object.entries(options).map(([k, v]): [string, string] => [k, String(v)]))}`),
 
     /** Step 1 of an upload from the browser. Check that the person may add files here first. */
     startUpload: (input: { name: string; size: number; mime?: string; folderPath?: string; callbackUrl?: string }) =>
