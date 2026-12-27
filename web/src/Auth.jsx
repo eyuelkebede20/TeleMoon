@@ -236,7 +236,7 @@ export default function Auth({ onAuth, onOpenDrop }) {
           </div>
 
           <p className="dim" style={{ textAlign: "center", margin: "10px 0 0", fontSize: "0.85rem" }}>
-            <a href="https://github.com/natinael96/TeleMoon/releases" target="_blank" rel="noreferrer">Get the app for Windows and Android</a>
+            <a href="https://github.com/eyuelkebede20/TeleMoon/releases" target="_blank" rel="noreferrer">Get the app for Windows and Android</a>
           </p>
 
           {onOpenDrop && (
